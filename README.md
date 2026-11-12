@@ -19,3 +19,12 @@ Starting with Logistic Regression as a baseline, then moving to Random Forest an
 - Evaluating everything with Stratified K-Fold cross-validation
 - Handling the class imbalance with class weighting and/or
   - Maybe SMOTE (generating synthetic fraud examples)
+
+### Progress
+
+- [x] implemented logistic regression
+  - Precision: 0.826, Recall: 0.632
+- [ ] make pipeline
+- [ ] stratified cv
+
+- [ ] take code out of notebook and into a script
